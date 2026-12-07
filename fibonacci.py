@@ -1,7 +1,7 @@
 
 class Fibonacci:
     def __init__(self, max_index):
-        if not isinstance(max_index, int):
+        if type(max_index) is not int:
             raise ValueError("max_index must be an integer")
 
         self.max_index = max_index
@@ -24,7 +24,5 @@ class Fibonacci:
                 self.current,
                 self.previous + self.current
             )
-        self.index +=1
+        self.index += 1
         return result
-
-

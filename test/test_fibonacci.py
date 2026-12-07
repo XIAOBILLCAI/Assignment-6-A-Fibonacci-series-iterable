@@ -15,4 +15,8 @@ def test_fibonacci_zero_returns_zero():
 def test_fibonacci_one_returns_zero_and_one():
     result = list(Fibonacci(1))
     assert result == [0,1]
+
+def test_fibonacci_two_returns_zero_one_one():
+    result = list(Fibonacci(2))
+    assert result == [0, 1, 1]
     

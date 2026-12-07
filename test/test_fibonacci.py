@@ -23,3 +23,7 @@ def test_fibonacci_two_returns_zero_one_one():
 def test_fibonacci_four_returns_sequence():
     result = list(Fibonacci(4))
     assert result == [0, 1, 1, 2, 3]
+
+def test_fibonacci_ten_returns_sequence():
+    result = list(Fibonacci(10))
+    assert result == [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55]

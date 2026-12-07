@@ -27,3 +27,7 @@ def test_fibonacci_four_returns_sequence():
 def test_fibonacci_ten_returns_sequence():
     result = list(Fibonacci(10))
     assert result == [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55]
+
+def test_negative_input_returns_empty_list():
+    result = list(Fibonacci(-1))
+    assert result == []

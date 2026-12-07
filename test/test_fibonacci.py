@@ -11,4 +11,8 @@ def test_non_integer_input_raises_value_error():
 def test_fibonacci_zero_returns_zero():
     result = list(Fibonacci(0))
     assert result == [0]
+
+def test_fibonacci_one_returns_zero_and_one():
+    result = list(Fibonacci(1))
+    assert result == [0,1]
     

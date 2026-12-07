@@ -19,4 +19,7 @@ def test_fibonacci_one_returns_zero_and_one():
 def test_fibonacci_two_returns_zero_one_one():
     result = list(Fibonacci(2))
     assert result == [0, 1, 1]
-    
+
+def test_fibonacci_four_returns_sequence():
+    result = list(Fibonacci(4))
+    assert result == [0, 1, 1, 2, 3]
